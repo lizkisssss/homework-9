@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Менеджер контактів</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        #contact-form { margin-bottom: 20px; padding: 15px; border: 1px solid #ccc; border-radius: 5px; }
+        #contact-form input { margin-right: 10px; padding: 8px; border: 1px solid #ddd; border-radius: 3px; }
+        #contact-list { width: 100%; border-collapse: collapse; }
+        #contact-list th, #contact-list td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        #contact-list button { margin-right: 5px; padding: 5px 10px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Менеджер контактів</h1>
+    <div id="contact-form">
+        <h2>Додати/Редагувати контакт</h2>
+        <input type="hidden" id="contact-id">
+        <input type="text" id="first-name" placeholder="Ім'я" required>
+        <input type="text" id="last-name" placeholder="Прізвище" required>
+        <input type="tel" id="phone" placeholder="Телефон" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <button onclick="saveContact()">Зберегти контакт</button>
+        <button onclick="clearForm()" id="clear-btn" style="display:none;">Скасувати редагування</button>
+    </div>
+    <hr>
+    <h2>Список контактів</h2>
+    <table id="contact-list">
+        <thead>
+            <tr>
+                <th>Ім'я</th>
+                <th>Прізвище</th>
+                <th>Телефон</th>
+                <th>Email</th>
+                <th>Дії</th>
+            </tr>
+        </thead>
+        <tbody>
+            </tbody>
+    </table>
+    <script src="./app.js"></script>
+</body>
+</html>
